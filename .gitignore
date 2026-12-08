@@ -1,0 +1,9 @@
+work/
+transcript
+*.wlf
+**/db/
+**/incremental_db/
+**/output_files/
+*.sof
+*.pof
+*.qws
